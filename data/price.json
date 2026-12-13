@@ -1,11 +1,11 @@
 {
   "mint": "9JK2U7aEkp3tWaFNuaJowWRgNys5DVaKGxWk73VT5ray",
-  "priceUsd": 0.004423,
+  "priceUsd": 0.00437,
   "totalSupplyTokens": "97462816.756316",
   "totalSupplyTokensNum": 97462816.756316,
   "supplyRaw": "97462816756316",
   "decimals": 6,
   "burnTotalTokens": 2500272.643362,
-  "burnTotalUsd": 11058.705901590127,
-  "updatedAt": "2026-12-13T03:32:01.913Z"
+  "burnTotalUsd": 10926.191451491939,
+  "updatedAt": "2026-12-13T18:38:58.902Z"
 }
