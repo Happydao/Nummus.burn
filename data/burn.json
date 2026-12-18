@@ -1,7 +1,12 @@
 {
-  "count": 40,
-  "totalUi": "2500272.643362",
+  "count": 41,
+  "totalUi": "3689294.998364",
   "burns": [
+    {
+      "amountUi": "1189022.355002",
+      "url": "https://solscan.io/tx/4SrjG1cGNsQCxFAP4gQhEaUxr7Z88fsRcQeCHQXT3E1mnvW2GYkjTdfo9vwtoXJeWaHPuR6EL8m8kVKpJMLm4BPJ",
+      "timestamp": "2026-12-18T09:04:20.000Z"
+    },
     {
       "amountUi": "44077.879803",
       "url": "https://solscan.io/tx/3pBNqkz8fBKtVWmxBT4YG4obM9PAtZEF5SwizyJvi3EnQT9EScgxUFWuPTeMK76M1oVxKxbhut5tzKT1q5pUheVt",
